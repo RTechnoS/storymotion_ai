@@ -1,5 +1,5 @@
 ---
-name: story-studio
+name: storymotion
 description: "Pembuat cerita pendek lintas genre dengan banyak gaya alur yang independen (seperti balik_kasta / balik-kasta). Bekerja bertahap dalam 3 output: (1) Alur Cerita Lengkap untuk review & ACC manual, (2) Naskah Voice Over bersih tanpa timestamp bertag ElevenLabs atau Google TTS, dan (3) Alur Cerita & Konsep visual tanpa teks VO (style-agnostic) untuk handoff ke skill animasi/motion lain (seperti @roblox). Gunakan ketika pengguna meminta konsep cerita, naskah VO cerita, atau menyebut nama gaya yang tersedia."
 ---
 

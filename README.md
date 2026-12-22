@@ -1,4 +1,4 @@
-# Story Studio (`storymotion_ai`)
+# Storymotion (`storymotion_ai`)
 
 Skill lintas AI Agent untuk membuat cerita pendek lintas genre dengan banyak gaya alur yang independen (default: `balik_kasta`). Bekerja bertahap agar hasil tetap terkontrol:
 
@@ -24,7 +24,7 @@ Skill lintas AI Agent untuk membuat cerita pendek lintas genre dengan banyak gay
 
 ## Cara Pasang di Berbagai AI Agent
 
-Repo ini menggunakan format standar **Agent Skills** (`SKILL.md` dengan YAML frontmatter `name: story-studio`), sehingga dapat langsung dipakai di berbagai AI Agent.
+Repo ini menggunakan format standar **Agent Skills** (`SKILL.md` dengan YAML frontmatter `name: storymotion`), sehingga dapat langsung dipakai di berbagai AI Agent.
 
 ### Cara Cepat (CLI `skills.sh`)
 
@@ -34,33 +34,44 @@ npx skills add RTechnoS/storymotion_ai
 
 ### Pasang Manual (`git clone`)
 
-Clone repo ini ke folder `skills/story-studio` milik agent yang dipakai:
+Clone repo ini ke folder `skills/storymotion` milik agent yang dipakai:
 
 | AI Agent | Global (semua proyek) | Lokal (per proyek) |
 | :--- | :--- | :--- |
-| **Universal (Antigravity, Cursor, Codex, dll.)** | — | `.agents/skills/story-studio` |
-| **Antigravity** | `~/.gemini/config/skills/story-studio` | `.agents/skills/story-studio` |
-| **Claude Code** | `~/.claude/skills/story-studio` | `.claude/skills/story-studio` |
-| **Codex (OpenAI)** | `~/.codex/skills/story-studio` | `.codex/skills/story-studio` |
-| **Cursor** | `~/.cursor/skills/story-studio` | `.cursor/skills/story-studio` |
-| **Gemini CLI** | `~/.gemini/skills/story-studio` | `.gemini/skills/story-studio` |
-| **GitHub Copilot** | — | `.github/skills/story-studio` |
+| **Universal (Antigravity, Cursor, Codex, dll.)** | — | `.agents/skills/storymotion` |
+| **Antigravity** | `~/.gemini/config/skills/storymotion` | `.agents/skills/storymotion` |
+| **Claude Code** | `~/.claude/skills/storymotion` | `.claude/skills/storymotion` |
+| **Codex (OpenAI)** | `~/.codex/skills/storymotion` | `.codex/skills/storymotion` |
+| **Cursor** | `~/.cursor/skills/storymotion` | `.cursor/skills/storymotion` |
+| **Gemini CLI** | `~/.gemini/skills/storymotion` | `.gemini/skills/storymotion` |
+| **GitHub Copilot** | — | `.github/skills/storymotion` |
 
 Contoh pemasangan global (ganti path sesuai tabel di atas):
 
 ```bash
-git clone https://github.com/RTechnoS/storymotion_ai.git ~/.gemini/config/skills/story-studio
+git clone https://github.com/RTechnoS/storymotion_ai.git ~/.gemini/config/skills/storymotion
 ```
 
 Contoh pemasangan lokal di dalam proyek (bisa langsung terbaca oleh banyak agent sekaligus):
 
 ```bash
-git clone https://github.com/RTechnoS/storymotion_ai.git .agents/skills/story-studio
+git clone https://github.com/RTechnoS/storymotion_ai.git .agents/skills/storymotion
 ```
 
-> **Windows (PowerShell):** ganti `~` dengan `$HOME`, misalnya `git clone https://github.com/RTechnoS/storymotion_ai.git "$HOME\.claude\skills\story-studio"`.
+> **Windows (PowerShell):** ganti `~` dengan `$HOME`, misalnya `git clone https://github.com/RTechnoS/storymotion_ai.git "$HOME\.claude\skills\storymotion"`.
 
 > **Untuk web chat (ChatGPT / Claude / Gemini web):** unggah `SKILL.md`, file gaya di `styles/`, dan file kontrak di `shared/` ke Project / Custom GPT / Gem.
+
+### Cara Panggil di Tiap AI Agent
+
+| AI Agent | Contoh Pemanggilan |
+| :--- | :--- |
+| **Antigravity** | `/storymotion` atau sebut `storymotion` |
+| **Claude Code** | `/storymotion <ide cerita>` |
+| **Cursor** | `/storymotion <ide cerita>` (atau otomatis dari `description`) |
+| **Codex (OpenAI)** | `$storymotion <ide cerita>` |
+| **Gemini CLI** | `@storymotion <ide cerita>` (atau otomatis dari `description`) |
+| **GitHub Copilot** | Otomatis terdeteksi dari `description` (bisa juga disebut `storymotion`) |
 
 ## Cara Menggunakan
 
