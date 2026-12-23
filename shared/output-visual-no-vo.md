@@ -6,6 +6,7 @@ Tujuan: **prompt bersih** untuk langsung diumpankan ke AI Agent skill pembuat an
 - **Netral gaya visual (*Style-Agnostic*):** jangan memaksa gaya render tertentu (jangan menulis *anime*, *Roblox blocky*, *Pixar 3D*, *flat 2D*, dll.) agar skill tujuan bebas menerapkan gayanya sendiri.
 - **Siap pakai dalam 1 *code block*:** cantumkan **Ringkasan Konsep, Latar & Daftar Aktor/Properti Penting**, **Total Durasi**, lalu **Daftar Adegan Bernomor dengan Estimasi Timestamp** (biasanya 6–10 adegan untuk 90 dtk; sesuaikan proporsional jika durasi berbeda). *(Timestamp hanya dipakai di Output 3 untuk memandu ritme animasi, sejajar dengan panjang baca Output 2.)*
 - Tiap adegan cukup memuat detail yang mengarahkan gerak: **Aksi & Ekspresi**, **Komposisi/Kamera Sederhana**, **Suasana/Pencahayaan**, dan **Efek Visual / SFX** bila relevan.
+- **Cek kontinuitas fisik terhadap Output 2:** posisi pegangan/benda, arah gerak, waktu (siang/malam), warna/bahan/kepemilikan properti, dan perpindahan barang dari satu meja/lokasi ke lokasi lain harus selaras penuh dengan naskah VO. Hindari menumpuk lebih dari 2 informasi visual baru secara serentak dalam adegan pendek; munculkan berurutan mengikuti irama VO.
 
 ## Contoh Penggalan Format
 *(Hanya ilustrasi struktur tanpa VO & netral gaya—jangan tiru tema, tokoh, atau latarnya.)*

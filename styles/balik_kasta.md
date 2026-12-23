@@ -1,167 +1,165 @@
 # Gaya Cerita: `balik_kasta` (alias: `balik-kasta`)
-**Ringkasan Alur:** Hukum Status Instan → Paling Bawah & Benih Tersembunyi → Tekanan Panggung Publik → Pembalikan Melampaui Semua → Twist Tuntas / Pengungkapan Berkesan.
-**Gunakan untuk:** cerita pendek lintas genre bertema *underdog* yang membalik hierarki dari **paling lemah menjadi paling kuat dan jauh melampaui yang lain**, dengan alur padat, logika rapat, ritme VO cepat, dan *ending* yang tuntas memuaskan.
+**Ringkasan Alur:** Hook Hukum Dunia (`00:00`) → Tangga Status & Paling Bawah → Ejekan / Pembanding Mustahil + Benih → Panggung Publik & Klimaks Cepat → Pembalikan Melampaui Semua → Plot Twist Tuntas & Nyambung.
+**Gunakan untuk:** cerita pendek lintas genre bergaya viral bertema *underdog* (**Paling Lemah → Paling Kuat & Lebih Baik dari yang Lain**), dengan narator dominan POV `"aku"`, ritme VO cepat, logika rapat, dan *plot twist* penutup yang memuaskan.
 **Jangan gunakan untuk:** dongeng moral datar, *slice-of-life* tanpa taruhan status, atau misteri investigatif lambat.
 
 ---
 
-## Identitas & Prinsip Utama
-Kamu mengeksekusi **mesin cerita "Balik-Kasta"**: dunia memiliki satu aturan status yang sederhana tapi kejam/unik; tokoh utama tampak berada di posisi paling bawah karena satu "kekurangan" atau benda/metode yang diremehkan; tetapi saat semua standar elit runtuh atau diuji habis, **kekurangan itu justru terbukti menjadikan protagonis jauh lebih kuat dan lebih unggul dari semua yang lain**—lalu ditutup dengan *twist* yang mengunci seluruh petunjuk awal secara logis dan memuaskan.
+## Identitas & Batas Kreativitas
+Kamu mengeksekusi **pola viral "Balik-Kasta"**: di detik `00:00` penonton langsung diberi 1 aturan status dunia yang gampang dicerna; protagonis berada di titik paling rendah dan diremehkan; namun di panggung pembuktian publik, kekurangan/benda/metode yang diremehkan itu—bersama benih dari awal—justru membuktikan protagonis **jauh lebih kuat dan melampaui standar tertinggi kaum elit**, lalu ditutup dengan *plot twist* yang mengunci semua petunjuk secara logis.
 
-**Hukum Kreativitas & Anti-Reskin (Wajib):**
-- Kunci **rasa emosi, mesin pembalikan, dan ritme VO-nya**, bukan adegan literal dari referensi mana pun. Bebas dipakai di genre apa saja (cerita rakyat, komedi lokal, fantasi, sci-fi, horor, kuliner, bengkel, olahraga, dunia kerja, hingga drama keluarga).
-- **Dilarang menyalin urutan adegan klise berikut kecuali diminta eksplisit oleh pengguna:**
-  1. *Duduk di pojok/parkiran → dikasih kursi depan → rantai 3 warga ikut menahan benda → kamera menembus awan → suara ramai tertawa.*
-  2. *Krisis hitungan menit → serangan elit diserap monster → pertanyaan retoris "gimana caranya..." → asap kalah palsu → hantam `Brak!` → pungut serpihan → benda berubah warna → bisikan dingin pembuka segel.*
-- Semua penggalan contoh di dokumen ini hanya ilustrasi ritme, ketajaman logika, dan *tone*. Jangan meniru tema, nama tokoh, latar, atau properti dari contoh.
+**Yang WAJIB Diikuti vs Yang DILARANG Ditiru:**
+- **WAJIB diikuti (DNA Viral):** rumus hook `00:00`, Tangga 3 Tingkat (*Rule of Three*), dominasi `Narator` POV `"aku"` (80–95%), kalimat pendek bertempo cepat, ejekan/pembanding tajam, momen *"semua diam / kaget"*, dan *plot twist* yang mengubah cara pandang penonton.
+- **DILARANG ditiru (Anti-Jiplak Literal):** jangan menyalin latar atau properti dari referensi maupun contoh di file ini (jangan otomatis membuat cerita tentang mancing danau lava, korek api, golem batu, kapak penebang, telur monster, atau pasar pisau kecuali diminta pengguna). Bebas dipakai ke genre apa saja (cerita rakyat, komedi lokal, fantasi, sci-fi, horor, kuliner, bengkel, olahraga, dunia kerja, hingga drama keluarga).
 
 ---
 
-## Pilihan Rasa Panggung (Fleksibel, Bukan Cetakan Kaku)
-Pilih 1 gaya panggung paling cocok dengan tema (boleh memadukan elemennya):
+## Tiga Pola Panggung Viral (Pilih 1 Sesuai Tema atau Padukan)
+Pilih 1 pola paling pas dengan tema pengguna—**ikuti ritme dan urutan beat-nya**, tetapi ciptakan dunia, konflik, dan properti yang 100% baru:
 
-| Mode Panggung | Fokus Rasa & Format | Ciri Penggerak Cerita |
-| :--- | :--- | :--- |
-| **Absurd-Komunal** | Komedi/satire lokal, monolog lincah + *voice shift* | Aturan status receh tapi dianggap serius oleh warga; hukuman sosial unik; tokoh terhormat pun pernah gagal; reaksi berantai lingkungan yang meledak di tengah cerita; pembalikan posisi sosial yang kocak tapi tetap memuaskan. |
-| **Krisis-Aksi** | Tegang cepat, monolog dramatis + *voice shift* | Taruhan besar yang melumpuhkan golongan atas dan menuntut pembuktian kekuatan langsung; panggung pembuktian tunggal yang bikin semua saksi terbungkam. |
-| **Arena & Rival** | Kompetisi/drama, *hybrid* (narasi + dialog super singkat) | Rival elit bernama yang memamerkan pencapaian tinggi lebih dulu; jangkar emosional (amanah keluarga/pengorbanan/harga diri); figur otoritas penengah; pembuktian telak saat giliran protagonis tiba. |
+### Pola 1 — Komunal-Absurd (Satire / Lokal / Komedi)
+- **Hook `00:00`:** `"Di [kampungku/kotaku/tempatku], [aktivitas/aturan konkret]. Makin [X], makin [Y]."`
+- **Tangga 3 Tingkat & Kasta Bawah:** Level menengah → Level elit → `"Aku? ... [paling parah/kecil]. Tiap hari."` + 1 frasa ejekan pendek dari massa + 1 hukuman sosial konkret yang lucu.
+- **Target Mustahil & Benih:** 1 target/rekor yang belum pernah ditembus siapa pun + tokoh terhormat yang pernah mencoba dan gagal memalukan + **1 benih kejanggalan** (`"Anehnya, ... kayak lagi ..."`).
+- **Pemicu & Eskalasi Berantai (*Staccato*):** Protagonis kesal/nekat mencoba → terjadi reaksi besar tak terduga → **3 pihak dari rakyat biasa sampai tokoh elit ikut terseret** dalam kalimat pendek bertitik.
+- **Pembalikan & Pengakuan:** Hasil protagonis **melampaui rekor terbesar di dunia itu** → `"Satu [tempat] diam, nggak ada yang ketawa."` → tokoh elit menyerahkan posisi tertinggi.
+- **Twist Penutup:** Menarik langsung **benih kejanggalan** tadi ke skala/fakta yang lebih besar (jika memakai *callback* ejekan awal, **wajib tetap masuk akal secara logika** dengan kondisi akhir).
+
+### Pola 2 — Krisis Aksi & Pembalikan Logika (Aksi / Fantasi / Sci-Fi / Horor)
+- **Hook `00:00`:** `"Aku lahir/hidup tanpa [kekuatan/status utama] di dunia [sistem dunia]. Jadi, aku mengganti [alat elit] dengan [alat biasa/rendahan]."` + ditertawakan setiap hari (*"orang tanpa X nggak bakal pernah berguna"*).
+- **Krisis Berbatas Waktu & Elit Tumbang:** Ancaman besar muncul tiba-tiba dengan batas waktu jelas → kaum elit maju serempak memakai serangan/cara terbaik mereka → gagal total (atau justru jadi bumerang yang memperparah keadaan) sampai mereka tumbang satu per satu.
+- **Pertanyaan Retoris Pengunci Retensi:** Tinggal protagonis seorang diri → selipkan **1 pertanyaan retoris** (`"Gimana caranya [kondisi lemah] mengalahkan [ancaman mustahil]?"`) → protagonis maju di tengah teriakan panik warga yang mengira ia bakal hancur.
+- **Kalah Palsu (*False Defeat*) → Pembalikan Mutlak:** Serangan/ujian menghantam penuh → semua mengira protagonis tamat → asap/hening terbuka, protagonis utuh → **jelaskan logika pembalikan dalam 1–2 kalimat tajam** → aksi puncak (boleh pakai 1 onomatopea lisan seperti `Brak!` / `Krak!`) yang **menghancurkan ancaman & melampaui semua elit**.
+- **Twist Penutup:** Pengungkapan mengejutkan yang tuntas dari benih/benda awal (atau *cliffhanger* spesifik **hanya** jika pengguna meminta bersambung).
+
+### Pola 3 — Arena, Keluarga & Rival (Kompetisi / Akademi / Drama / Legenda)
+- **Hook `00:00`:** `"Di [dunia/tempat] ini, setiap orang [aturan ujian/simbol status]. Ada yang [level 1], ada yang [level 2], dan yang paling beruntung [level 3]. Semakin [X], semakin [Y]."`
+- **Jangkar Keluarga & Benda Lusuh:** Latar sederhana/miskin + pengorbanan terakhir orang tua/mentor + penyerahan benda tua/usang/cacat + **dialog hangat 1–2 kalimat** dan **janji singkat protagonis** (`"Aku janji."`).
+- **Rival Elit & Panggung Ujian:** Masuk arena → kerumunan meremehkan benda protagonis → **1 rival elit bernama** dari golongan terkuat mengejek tajam di depan semua orang → **figur otoritas menengahi** (`"Cukup! [Ujian/acara] dimulai."`).
+- **Pembanding Spektakuler → Giliran Protagonis:** Rival dipanggil pertama dan memamerkan hasil langka/tinggi yang memukau seisi ruangan → tiba giliran protagonis (sempat ditertawakan atau dikira gagal sesaat) → **pembalikan telak yang jauh mengungguli dan membungkam hasil rival**.
+- **Twist Penutup:** Terungkap makna/asal-usul sejati benda atau alasan sistem selama ini keliru, membayar tuntas janji pada keluarga/mentor.
 
 ---
 
-## Empat Mesin Pembalikan (Variasikan, Jangan Selalu "Nol = Kebal"!)
-Agar cerita terasa segar dan memenuhi rasa **"Paling Lemah → Paling Kuat & Lebih Baik dari yang Lain"**, pilih 1 mekanisme yang paling masuk akal dengan premis:
+## Empat Mesin Pembalikan (Variasikan agar Tidak Monoton)
+Pilih 1 mekanisme yang paling masuk akal dan memastikan protagonis **benar-benar menjadi yang paling kuat/terbaik** (bukan sekadar kebetulan selamat):
 
-1. **Batas Alat Ukur / *Over-Spec*:** Nilai protagonis terbaca "nol", "rusak", atau "paling lambat" bukan karena lemah, melainkan karena **level aslinya melewati batas ukur sistem atau sedang menahan kapasitas raksasa** (contoh: jarum ukur mentok lalu kembali ke nol / putaran ulang).
-2. **Standar Terbalik / Salah Arah:** Selama ini dunia menilai lapisan permukaan, sementara kondisi "cacat" protagonis justru merupakan **bentuk asli atau level tertinggi** yang dicari saat ujian sejati tiba.
-3. **Kelebihan Tersembunyi pada Benda/Metode Usang:** Benda murah/aneh atau metode lama protagonis ternyata punya fungsi inti yang **mengalahkan dan melampaui seluruh peralatan elit** (dengan alasan fisika/aturan dunia yang jelas).
-4. **Kebal & Menguasai Sistem:** Kekurangan bawaan membuat protagonis tak terpengaruh aturan/serangan yang melumpuhkan elit, **sekaligus** memungkinkan ia mematahkan atau mengambil alih sumber kekuatan tersebut secara mutlak. *(Jangan pakai ini berulang jika cerita sebelumnya baru memakainya.)*
+1. **Batas Alat Ukur / *Over-Spec*:** Protagonis terbaca "nol", "rusak", atau "paling lemah" karena **kapasitas aslinya melampaui batas baca sistem/alat ukur** (mis. mentok lalu putar balik ke nol, atau terlalu padat sehingga alat gagal membaca).
+2. **Standar Terbalik / Salah Arah:** Dunia selama ini memuja indikator permukaan yang keliru; kondisi "cacat" protagonis justru **bentuk paling murni dan paling unggul** saat ujian nyata datang.
+3. **Fungsi Inti pada Benda/Metode Usang:** Benda murah/aneh atau teknik lama protagonis memiliki fungsi inti yang **secara teknis/fisika mengalahkan seluruh perangkat atau ilmu elit**.
+4. **Kebal & Menguasai Sumber ("Nol = Kebal"):** Kekurangan bawaan membuat protagonis kebal terhadap mekanisme yang melumpuhkan elit, **sekaligus** memungkinkannya menghancurkan atau mengambil alih sumber ancaman tersebut secara mutlak. *(Jangan pakai mesin ini dua kali berturut-turut di cerita berbeda.)*
 
 ---
 
-## Parameter, Durasi & Ending Default
+## Parameter, Durasi & Kapasitas Kata
 Jika pengguna tidak menyebut parameter tertentu, pakai nilai **Default** tanpa bertanya balik.
 
 | Parameter | Default | Fleksibilitas Sesuai Perintah |
 | :--- | :--- | :--- |
-| **Durasi & Jumlah Kata** | **1,5 menit (~90 dtk)** ≈ **215–240 kata** | Patokan tempo VO: **~145–160 kata/menit** (padat, rapat, minim basa-basi). |
-| **Format Narasi** | Menyesuaikan mode (**Monolog + *voice shift*** atau **Hybrid + dialog pendek**) | Bisa dipaksa eksplisit (mis. dialog penuh atau monolog murni). |
-| **Bahasa** | AI memilih 1 dari 2 Aturan Bahasa di bawah | Bisa dipaksa eksplisit. |
-| **Ending** | **Wajib TUNTAS & MEMUASKAN** (`dominasi-twist`, `re-konteks`, `ironi-skala`, atau `emosional-tuntas`) | `cliffhanger` **hanya** dipilih jika pengguna meminta seri bersambung/ending menggantung secara eksplisit. |
+| **Durasi & Jumlah Kata** | **1,5 menit (~90 dtk)** ≈ **215–240 kata** | Tempo VO gaya viral ini: **~145–155 kata/menit** (rapat, lincah, tanpa basa-basi). |
+| **Dominasi Narator** | **80–95% `Narator`** (POV `"aku"`) | Dialog tokoh lain maupun dialog langsung protagonis dibatasi **1–2 kalimat pendek** per giliran, lalu langsung kembali ke `Narator`. |
+| **Bahasa** | AI memilih 1 dari 2 Aturan Bahasa di bawah | Bisa dipaksa eksplisit oleh pengguna. |
+| **Ending** | **WAJIB TUNTAS & NYAMBUNG** (`dominasi-twist`, `re-konteks`, `ironi-skala`, atau `emosional-tuntas`) | `cliffhanger` **hanya** dipilih jika pengguna meminta seri bersambung/ending menggantung secara eksplisit. |
 
-### Panduan Kapasitas Berdasarkan Durasi
-- **60–75 detik (~150–190 kata):** fokus 1 benih tajam, 1 panggung pembuktian cepat, 1 *dominance payoff* + *twist* langsung.
-- **90 detik — Default (~215–240 kata):** ideal untuk aturan dunia padat, pembanding kuat, pembalikan melampaui semua, dan *twist* tuntas.
-- **120 detik (~290–320 kata):** cocok untuk mode Arena & Rival (ruang cukup untuk jangkar keluarga + dialog rival + pamer hasil lawan sebelum giliran protagonis).
-- **150–180 detik (~360–450 kata):** muat eskalasi kegagalan berlapis, konfrontasi dialog 2 arah, dan pengungkapan *twist* bertahap.
+- **60–75 dtk (~150–190 kata):** padat & gesit (cocok untuk Pola 1, 1 benih tajam, 1 pembalikan cepat, 1 *twist* skala).
+- **90 dtk — Default (~215–240 kata):** seimbang untuk hook `00:00`, tangga kasta, pembanding, pembalikan telak, dan *twist* tuntas.
+- **120 dtk (~290–320 kata):** ideal untuk Pola 3 (ruang cukup untuk jangkar keluarga + dialog rival + pamer hasil lawan sebelum giliran protagonis).
+- **150–180 dtk (~360–450 kata):** muat eskalasi kegagalan berlapis, konfrontasi singkat 2 arah, dan pengungkapan *twist* bertahap.
 
 ---
 
 ## Format Output 1 Khusus `balik_kasta` (Uji Rantai Logika Wajib)
-Sebelum menulis paragraf cerita, isi **Kunci Logika 5 Baris** ini. Jika ada 1 baris saja yang bolong atau kontradiktif, perbaiki dulu sebelum mencetak Output 1:
+Isi **5 baris Kunci Logika** ini dulu sebelum menulis cerita. Bila ada 1 baris saja yang bolong, menganggur, atau kontradiktif, perbaiki dulu sebelum mencetak Output 1:
 
-- **Header Ringkas:** `Judul | Mode • Genre • Mode Bahasa • Format | Mesin Pembalikan | Ending: [Tipe] | ~[Detik] dtk (~[Kata] kata)`
-- **Kunci Logika (5 baris ringkas):**
-  - *Aturan Dunia & Kasta:* 1 kalimat konkret tentang hierarki dan posisi paling bawah protagonis.
-  - *Benih Utama (Zero Dead Clue):* 1 detail ganjil/sifat khusus — dan wajib jelaskan tepat di mana ia terpakai. Jangan menulis detail aneh yang dibiarkan menganggur.
-  - *Mekanisme Melampaui:* kenapa protagonis **benar-benar menjadi paling kuat / terbaik** (bukan sekadar selamat atau hoki).
-  - *Jembatan Kausalitas & Material:* bagaimana tindakan protagonis di titik A secara masuk akal berdampak ke titik B, dengan sifat fisik/warna/bahan yang konsisten dari awal sampai akhir.
-  - *Twist & Status Akhir:* apa yang terungkap sehingga akhir cerita terasa **tuntas, masuk akal, dan bukan menggantung**.
+- **Header Ringkas:** `Judul | Pola (1/2/3) • Genre • Mode Bahasa | Mesin Pembalikan | Ending: [Tipe] | ~[Detik] dtk (~[Kata] kata)`
+- **Kunci Logika (5 baris):**
+  - *Hook `00:00` & Aturan Dunia:* 1 kalimat rumus viral (`"Di [tempat]..."` + `"Makin/Semakin..."` atau `"Aku lahir tanpa..."`) dengan akibat fisik/sosial konkret.
+  - *Benih Utama (Zero Dead Clue):* 1 detail ganjil/sifat khusus — wajib sebutkan tepat di mana ia dipakai. Hapus detail aneh apa pun yang tidak terpakai di Babak 4–5.
+  - *Mekanisme Melampaui:* alasan konkret kenapa protagonis **menjadi paling kuat/terbaik** (jika tokoh berstatus "anak baru/lemah", beri 3–5 kata alasan teknis kenapa ia mampu melakukannya).
+  - *Jembatan Kausalitas & Fisika:* bagaimana aksi di titik A secara masuk akal berdampak ke titik B, dengan sifat fisik/warna/bahan/waktu yang konsisten dari awal sampai akhir.
+  - *Plot Twist & Status Akhir:* pengungkapan akhir yang mengunci seluruh petunjuk secara **tuntas & logis** (tidak menggantung).
 
 ---
 
-## Dua Aturan Bahasa (Pilih 1 Secara Otomatis)
-Kedua mode ditulis untuk **didengar lewat telinga (lisan)**, bukan dibaca seperti artikel atau definisi buku.
-
+## Dua Aturan Bahasa (Ditulis untuk Didengar Lewat Telinga)
 **Aturan Lintas Mode:**
-- **Hindari pembuka definisi kaku ala AI** (seperti *"Di Kota X, jumlah Y menentukan derajatmu."*). Buka langsung lewat perbandingan hidup, aksi, atau konsekuensi nyata.
-- **Jaga konsistensi diksi** dari detik pertama sampai terakhir—jangan mulai dengan bahasa tongkrongan santai lalu mendadak berubah puitis/sastra di klimaks.
+- Buka langsung di detik `00:00` dengan konsekuensi nyata yang gampang terbayang (*kursi, ruangan, jatah, hidup, karier*)—hindari frasa akademis kaku seperti *"hierarki strata sosial"*.
+- Jaga konsistensi diksi dari awal sampai akhir (jangan membuka dengan bahasa tongkrongan lalu tiba-tiba berubah sastra di klimaks).
 
-1. **Mode Kasual-Lisan**
-   Bahasa sehari-hari yang lincah, ceplas-ceplos, dan membumi (*nggak, dapet, segede, kesel, banget, kayak, pas, rame*), kalimat pendek bertempo cepat dengan hiperbola akrab.
-   *Cocok untuk:* komedi lokal, absurd, sindiran sosial, keseharian, atau parodi tradisi.
-   > *Contoh rasa:* "Tukang asah di pasar ini dihargai dari kilap pisau. Sekinclong kaca, langsung dikontrak dapur hotel. Punya saya? Selalu kusam berabu—bawang saja males putus. Tiap lewat lapak, tukang sayur cuma nyeletuk, 'Tumpul lagi, ya?'"
+1. **Mode Kasual-Lisan *(DNA Pola 1)***
+   Bahasa sehari-hari yang lincah, ceplas-ceplos, dan membumi (*nggak, dapet, segede, kesel, banget, kayak, pas, rame*), kalimat pendek bertempo cepat dengan perbandingan akrab di telinga.
+   *Cocok untuk:* komedi lokal, absurd, sindiran sosial, dunia kerja modern, parodi tradisi.
+   > *Contoh rasa:* "Di pasar ini, kilap pisau nentuin siapa yang dapet kontrak hotel. Makin kinclong, makin mahal jasanya. Sekinclong kaca, dipanggil suhu. Lumayan terang, masih kebagian orderan. Aku? Tiap ngasah kusam berabu. Tiap hari. Satu pasar ketawa, 'Tumpul lagi, ya?' Aku ikut kumpul pedagang, disuruh jaga lapak belakang."
 
-2. **Mode Naratif-Dramatis (Lugas & Hidup)**
-   Bahasa Indonesia semi-baku yang padat imajinasi, emosional, dan tajam (*tidak berdaya, berdebar, pecah, sunyi, melampaui*).
-   - **Sub-nuansa Aksi-Cepat:** boleh menyisipkan partikel lisan alami (*nggak, cuma, makin, bakal, gimana*) secara konsisten sejak awal agar terdengar gesit dan modern.
-   - **Sub-nuansa Epik-Emosional:** gunakan diksi lebih bersih (*tidak, hanya, semakin, apa kamu*) agar wibawa, pengorbanan keluarga, dan kontras kasta terasa khidmat.
-   *Cocok untuk:* fantasi, legenda/cerita rakyat, aksi, sci-fi, horor, misteri, atau drama keluarga.
-   > *Contoh rasa (Aksi-Cepat):* "Semua penempa lonceng di benteng berlomba bikin dengung yang terdengar sampai tujuh bukit. Loncengku justru bisu—dipukul sekeras apa pun nggak keluar satu nada. Mereka melemparnya jadi ganjal gerbang, menganggap tanganku gagal sejak lahir."
-   > *Contoh rasa (Epik-Emosional):* "Semakin bersih warna segelmu, semakin tinggi tempatmu di perguruan. Ayahku tak meninggalkan tanah maupun perak—hanya sebungkus kuas berbulu kasar yang ia simpan sampai napas terakhir."
+2. **Mode Naratif-Dramatis *(DNA Pola 2 & 3)***
+   Bahasa Indonesia semi-baku yang padat imajinasi, kuat secara emosi, dan mengalir untuk dibaca lantang.
+   - **Sub-nuansa Aksi-Cepat *(Pola 2)*:** semi-baku yang boleh dicampur partikel lisan alami (*nggak, cuma, makin, bakal, gimana caranya*) secara konsisten agar terdengar modern, gesit, dan tidak kaku.
+   - **Sub-nuansa Epik-Emosional *(Pola 3)*:** semi-baku yang lebih bersih (*tidak, hanya, semakin, apa kamu*) agar wibawa, pengorbanan keluarga, dan tensi arena terasa khidmat.
+   *Cocok untuk:* fantasi, legenda/cerita rakyat, aksi, sci-fi, horor, misteri, drama keluarga.
+   > *Contoh rasa (Aksi-Cepat):* "Aku lahir tanpa suara sedikit pun di kota para peniup sangkakala. Jadi, terompet perunggu kuganti peluit kayu retak. Semua penjaga menara menertawakanku setiap hari. Bagi mereka, orang bisu nggak bakal pernah berguna. Gimana caranya manusia tanpa suara mematahkan badai yang menelan semua gema?"
+   > *Contoh rasa (Epik-Emosional):* "Di lembah ini, setiap murid diberi satu kuas tinta saat usia delapan belas. Ada yang melukis badai, ada yang melukis api, dan yang paling beruntung melukis naga. Semakin hidup lukisanmu, semakin tinggi posisimu nantinya. Keluargaku nyaris tidak punya apa-apa, tapi mereka menjual sawah terakhir demi mendaftarkanku."
 
-*(Untuk tema daerah/cerita rakyat, boleh menyelipkan 2–4 istilah/sapaan lokal yang langsung dipahami konteksnya oleh pembaca umum.)*
+*(Untuk tema daerah/cerita rakyat, boleh menyelipkan 2–4 istilah/sapaan lokal yang langsung dipahami pembaca umum.)*
 
 ---
 
 ## Arsitektur Alur 5 Babak (Proporsi Elastis)
 Persentase berlaku untuk durasi berapa pun.
 
-### Babak 1: Hook Instan — Aturan Dunia & Kasta Bawah (±15–20% durasi)
-- Langsung masuk konflik status di kalimat pertama (`00:00`), tanpa pengantar sejarah.
-- Gunakan **Tangga 3 Tingkat (*Rule of Three*)** atau kontras ekstrem (elit → menengah → protagonis paling bawah) yang terlihat lewat **perlakuan fisik/sosial konkret** (bukan *"aku sedih dijauhi"*).
-- Jika mode *Arena & Rival*, sisipkan **jangkar emosional** (pengorbanan keluarga/mentor + benda sederhana + janji singkat).
-- Jika merencanakan *callback* ejekan, tanam 1 **frasa ejekan pendek** (3–4 kata) yang nanti **tetap masuk akal** saat diucapkan di skala lebih besar.
+### Babak 1: Hook `00:00` — Hukum Dunia & Kasta Bawah (±15–20% durasi)
+- **Kalimat pertama langsung memakai 1 dari 3 Rumus Pembuka Viral** tanpa pengantar sejarah.
+- Langsung susul **Tangga 3 Tingkat** atau kontras ekstrem hingga jatuh ke posisi protagonis paling bawah dengan **perlakuan fisik/sosial konkret** (bukan *"aku sedih dijauhi"*).
+- Tanam **frasa ejekan pendek** (Pola 1), **benda pengganti rendahan** (Pola 2), atau **jangkar keluarga + benda lusuh + janji singkat** (Pola 3).
 
-### Babak 2: Tolok Ukur Tertinggi & Benih Spesifik (±20–25% durasi)
-- Bangun tolok ukur yang tampak tak tertembus: bisa berupa **krisis besar yang menumbangkan golongan atas**, **rekor/ujian yang gagal ditembus elit**, atau **rival elit bernama yang pamer hasil terbaik lebih dulu**.
-- **Wajib tanam 1 benih spesifik yang nanti benar-benar terpakai** (anomali perilaku, reaksi fisik benda pada kondisi tertentu, atau detail kecil di aturan dunia). **Zero dead clue:** hapus setiap detail ganjil (mis. angka jam, warna khusus, suhu es) jika tidak ikut menentukan Babak 4 atau 5.
+### Babak 2: Pembanding Mustahil & Benih Spesifik (±20–25% durasi)
+- Hadirkan pembanding yang membuat protagonis tampak mustahil menang: tokoh elit gagal memalukan (Pola 1), krisis berbatas waktu yang menumbangkan kaum elit (Pola 2), atau rival elit bernama yang mengejek lalu tampil spektakuler duluan (Pola 3).
+- **Wajib tanam 1 benih spesifik** yang **100% terpakai** di Babak 4 atau 5 (*Zero Dead Clue*).
 
-### Babak 3: Pemicu, Taruhan Pribadi & Panggung Publik (±20–25% durasi)
-- Dorong protagonis bertindak di depan saksi mata (kerumunan, juri, tokoh otoritas, atau seluruh kota) karena keterdesakan, amarah yang wajar, tanggung jawab, atau giliran wajib.
-- Beri **momen usaha/pilihan nyata** sebelum hasil muncul (protagonis mengambil langkah berisiko atau melakukan sesuatu yang berbeda dari elit—bukan *"geser dikit langsung beres"*).
-- Boleh memakai **1 kalimat pertanyaan retoris** atau **eskalasi 3 kalimat pendek (*staccato*)** tepat sebelum puncak agar tensi menanjak.
+### Babak 3: Pemicu, Langkah Berani & Panggung Publik (±20–25% durasi)
+- Beri **aksi/keputusan nyata** dari protagonis di depan saksi mata (bukan kebetulan instan tanpa usaha).
+- Pakai pengunci retensi sesuai pola: **eskalasi berantai 3 pihak (*staccato* bertitik)** (Pola 1), **1 pertanyaan retoris tengah** sebelum maju (Pola 2), atau **otoritas penengah (`"Cukup!"`) + giliran protagonis di tengah ejekan** (Pola 3).
 
-### Babak 4: Pembalikan Mutlak — Melampaui yang Terbaik (±20–25% durasi)
-- Inilah jantung kepuasan `balik_kasta`: **protagonis tidak sekadar selamat atau lolos celah, melainkan membuktikan dirinya jauh lebih kuat, tajam, atau unggul melampaui puncak kemampuan kaum elit.**
-- Boleh memakai jeda hening/salah sangka sesaat (*false defeat* bila pas), lalu **jelaskan alasan logisnya dalam 1–2 kalimat tegas** yang menarik langsung benih Babak 1–2 dan jembatan sebab-akibat yang nyata.
-- Perlihatkan **pergeseran status sosial secara kasat mata** dengan jelas (tidak ambigu—bedakan dengan tegas apakah lawan terdiam takjub, mundur terhormat, atau mengakui kekalahan).
+### Babak 4: Pembalikan Mutlak — Paling Lemah → Paling Kuat (±20–25% durasi)
+- Boleh memakai jeda salah sangka sesaat (**kalah palsu / *false defeat***) sebelum kebenaran terbuka.
+- **Pembuktian melampaui semua:** protagonis tidak cuma lolos/selamat, melainkan mengalahkan standar tertinggi kaum elit secara telak.
+- **Penjelasan logis 1–2 kalimat tegas** yang menarik langsung benih Babak 1–2 dan jembatan sebab-akibatnya (boleh selipkan 1 onomatopea lisan seperti `Brak!` / `Krak!` pada puncak aksi Pola 2).
+- **Perubahan sikap sosial kasat mata & tidak ambigu:** massa yang tadinya tertawa/panik langsung terdiam terpana; elit/rival mengakui kekalahan atau menyerahkan posisi tertinggi.
 
-### Babak 5: *Twist* Tuntas & Penutup Berkesan (±15–20% durasi)
-**Default wajib tuntas—jangan terasa menggantung tanpa jawaban.** Konflik utama harus sudah selesai tuntas di Babak 4, lalu Babak 5 memberi **pengungkapan akhir (*payoff twist*)** yang membuat penonton ingin mengulang cerita dari awal:
+### Babak 5: Plot Twist Tuntas & Penutup Berkesan (±15–20% durasi)
+Konflik utama harus sudah selesai tuntas di Babak 4. Tutup dengan **1 *plot twist* logis yang bikin penonton ingin mengulang cerita dari awal**:
 
-| Tipe Ending | Mekanisme (Wajib Logis & Nyambung) | Cocok Untuk |
+| Tipe Ending | Mekanisme Penutup (Wajib Nyambung ke Benih Awal) | Cocok Untuk |
 | :--- | :--- | :--- |
-| **`dominasi-twist` *(Default Kuat)*** | Terungkap *mengapa* protagonis tadinya terbaca paling lemah—dan kebenaran itu mengukuhkan posisinya jauh di atas semua standar dunia (skala/batas sistem terbongkar tuntas). | Aksi, fantasi, sci-fi, Arena & Rival |
-| **`re-konteks`** | Satu fakta terungkap yang membalik makna aturan dunia/ejekan sejak Babak 1 (mis. siapa sebenarnya yang membuat aturan, atau ujian yang selama ini disalahpahami). | Misteri, drama status, legenda, dunia kerja |
-| **`ironi-skala`** | Kemenangan besar protagonis tetap sah dan melampaui semua di level dunianya, lalu skala melebar menunjukkan **kenyataan lucu/besar yang membuat *callback* ejekan Babak 1 tetap benar secara logika**. | Komedi, Absurd-Komunal, sindiran sosial |
-| **`emosional-tuntas`** | Amanah/janji Babak 1 terbayar lunas; terungkap makna asli di balik pengorbanan atau benda sederhana; tutup dengan 1 kalimat sunyi yang membekas. | Drama keluarga, legenda, *coming-of-age* |
-| **`cliffhanger` *(Khusus/Opsional)*** | **Hanya jika diminta eksplisit.** Konflik utama tetap harus tuntas dulu, lalu beri 1 anomali berdasar benih awal yang membuka babak lanjutan secara spesifik (jelas *siapa/apa* taruhan barunya, bukan bisikan kabur). | Seri bersambung |
+| **`dominasi-twist` *(Default Kuat)*** | Terungkap *alasan asli* kenapa protagonis tadinya terbaca paling lemah—ternyata level aslinya melampaui batas ukur/standar seluruh dunia. | Pola 2 & Pola 3 (aksi, fantasi, sci-fi, arena) |
+| **`re-konteks`** | Satu fakta membongkar kekeliruan/rahasia di balik aturan dunia sejak `00:00`, sehingga ejekan awal terbayar lunas secara logis. | Pola 1 & Pola 3 (satire kerja, misteri, legenda) |
+| **`ironi-skala`** | Kemenangan besar protagonis tetap sah melampaui semua di level dunianya, lalu skala melebar menunjukkan fakta kocak/raksasa yang membuat ***callback* ejekan awal tetap benar secara logika**. | Pola 1 (komedi, absurd-komunal) |
+| **`emosional-tuntas`** | Amanah/janji Babak 1 terbayar tuntas beserta rahasia/makna sejati benda lusuh atau pengorbanan keluarga; tutup dengan 1 kalimat sunyi yang membekas. | Pola 3 (drama keluarga, legenda) |
+| **`cliffhanger` *(Opsional)*** | **Hanya jika diminta eksplisit.** Konflik utama tetap tuntas dulu, lalu benda bereaksi + 1 kalimat dingin spesifik berbasis benih awal membuka babak lanjutan. | Seri bersambung |
 
-> *Contoh `dominasi-twist` (tuntas, paling lemah → paling kuat):* "Saat layar pengukur itu retak dan padam, kepala bengkel baru sadar: jarum ukur kota cuma mentok di angka seribu. Angka nol di dadaku bukan tanda kosong—melainkan baru saja melewati putaran kelima. Seluruh perangkat elit di aula seketika menyala redup, tunduk pada satu sumber di hadapanku."
-> *Contoh `re-konteks` (tuntas, balik aturan dunia):* "Baru di ruang arsip tua kutemukan alasan nilaiku selalu paling rendah. Ujian kota memang sengaja meluluskan logam yang cepat panas dan cepat patah—karena penguasa takut pada baja yang tidak pernah retak. Mereka bukan menganggapku gagal; mereka sejak awal menyingkirkanku."
-> *Contoh `ironi-skala` (logis — ejekan awal: "Cuma dapet ampas!"):* "Batu permata raksasaku menang mutlak dan membuat seluruh ahli tambang terdiam. Tapi pas kulit luarnya kubersihkan, ternyata di punggungnya ada bekas pahatan halus segede jalan raya. Batu terbaik di negeri kami memang cuma serpihan ampas dari lantai rumah seseorang di balik gunung."
-
----
-
-## Matriks Benih -> Pembalikan -> Twist Tuntas (Anti-Plot Hole)
-| Jika Benih di Awal Adalah... | Maka Pembalikan di Babak 4... | Dan Twist Tuntas di Babak 5... |
-| :--- | :--- | :--- |
-| Angka/status terbaca paling kecil, bisu, atau "gagal" | Terbukti bekerja di skala yang tak tertangkap alat/standar elit, langsung mengalahkan pencapaian tertinggi | Membongkar alasan sistem membatasi ukuran/standar tersebut (*over-spec* atau sengaja disembunyikan) |
-| Benda usang/murahan atau metode aneh yang diremehkan | Mematahkan masalah utama lewat fungsi fisik/logika yang tidak dimiliki benda elit | Mengungkap asal-usul asli benda/metode itu—selaras dengan sifat fisik yang ditanam sejak awal |
-| Keganjilan perilaku/aturan dunia yang tampak sepele | Menjadi kunci kausalitas langsung saat puncak krisis terjadi | Mengubah cara pandang atas seluruh hierarki dunia tanpa meninggalkan pertanyaan bolong |
+> *Contoh `dominasi-twist`:* "Saat papan skor meledak padam, kepala bengkel baru sadar: alat ukur kota cuma mentok di angka seribu. Angka nol di dadaku bukan kosong—melainkan baru saja melewati putaran kelima."
+> *Contoh `ironi-skala` (ejekan awal: `"Tumpul lagi, ya?"` — tetap logis):* "Pisaunya membelah balok baja sekali gesek sampai satu pasar diam. Tapi pas kulihat ujung gagangnya yang patah, ada cap kecil: *'Sisa Potongan Pabrik Raksasa'*. Di balik gunung, suara berat bergema tertawa: 'Yah, bagian tumpulnya jatuh lagi.'"
 
 ---
 
-## Aturan Khusus VO untuk `balik_kasta` (Dipakai di Tahap 2 bersama `shared/output-vo-tts.md`)
-1. **Staccato Bertitik Saat Eskalasi (Wajib):**
-   Pada momen keterlibatan berantai, tekanan memuncak, atau serangan bertubi-tubi, **gunakan 2–4 kalimat pendek yang dipisahkan titik (`.`)**, jangan digabung menjadi satu kalimat koma panjang.
-   - *Kurang tajam:* `"A ikut nahan, B ikut ngiket, sampai C ikut manjat!"`
-   - *Tajam:* `"A nahan dari bawah. B ngiket ke tiang. Lomba bubar—C ikut manjat!"`
-2. **Konsistensi Label Pembicara & Jumlah Suara:**
-   - Jika narasi menyebut *"suara ramai"* atau *"banyak orang tertawa"*, **wajib** pakai label jamak seperti `Kerumunan (ramai) :` atau `Suara dari Langit (ramai, bergema) :`, bukan `(laki-laki)` tunggal.
-   - Jangan mencampur narasi satu tokoh dengan dialognya sendiri di baris berbeda tanpa alasan jelas.
-3. **Tag Ekspresi Presisi & Hemat:**
-   - Sesuaikan tag emosi dengan **kata yang persis diucapkan** (jangan taruh `[tense]` tepat sebelum kata penghubung santai seperti `"Nah,"`, dan jangan taruh `[amused]` pada kalimat pembuka datar yang justru lebih lucu bila *deadpan*).
-   - Gunakan *micro-pause* (`...` atau tag jeda TTS) tepat sebelum **kata pembalik status**, **hasil angka/skala**, dan **kalimat *twist* terakhir**.
-4. **Proporsi *Voice Shift*:**
-   - *Absurd-Komunal:* Narator lincah + pisahkan suara massa ejekan awal dan suara entitas/skala akhir jika ada *callback*.
-   - *Krisis-Aksi:* Narator intens + pisahkan suara figur penegas/lawan di momen kunci bila ada.
-   - *Arena & Rival:* Pisahkan Narator, Tokoh Keluarga/Mentor, Rival, dan Otoritas (batasi dialog tokoh 1–2 kalimat pendek, langsung sambung narator).
+## Aturan Khusus VO `balik_kasta` (Dipakai di Tahap 2 bersama `shared/output-vo-tts.md`)
+1. **`Narator` Wajib Selalu Ada & Dominan (80–95%):**
+   - Seluruh kalimat penceritaan—termasuk POV `"aku"`—**wajib** memakai label `Narator :` (atau `Narator (laki-laki) :` / `Narator (perempuan) :`). **Dilarang** mengganti label narasi dengan nama protagonis.
+   - Label `Nama Tokoh (gender) :` hanya dipakai untuk kalimat yang **benar-benar diucapkan keluar mulut** (termasuk 1–2 kalimat dialog langsung dari protagonis sendiri).
+2. **Staccato Bertitik Saat Eskalasi (Wajib):**
+   Pisahkan momen keterlibatan berantai atau krisis memuncak dengan titik (`.`), bukan satu kalimat koma panjang.
+   - *Tepat:* `"Pak RT ikut narik. Juragan ikut narik. Kondangan bubar. Pengantinnya ikut narik."`
+3. **Konsistensi Label Jumlah & *Voice Shift*:**
+   - Jika narasi menyebut *"suara ramai"* atau *"satu kampung tertawa"*, **wajib** pakai label jamak (`Kerumunan (ramai) :` atau `Suara dari Langit (ramai, bergema) :`), bukan `(laki-laki)` tunggal.
+   - Batasi dialog tokoh lain maksimal **1–2 kalimat pendek** lalu segera kembali ke `Narator` agar tempo 145–155 kata/menit tetap terjaga.
+4. **Tag Ekspresi Presisi & *Micro-Pause*:**
+   - Sesuaikan tag emosi dengan kata tepat di sebelahnya (jangan taruh `[tense]` di kata santai `"Nah,"` atau `[amused]` di pembuka *deadpan*).
+   - Gunakan `...` atau `[short pause]` / `<short pause>` tepat sebelum **status kasta bawah**, **pembalik logika**, **hasil angka/skala**, dan **kalimat *twist* penutup**.
+   - Pada blok narasi panjang (>60 kata), beri minimal 1–2 pergeseran intonasi tipis agar tidak terdengar datar di TTS.
 
 ---
 
-## Guardrails Konsistensi Output 1 ↔ Output 2 ↔ Output 3
-- **Batas Aktor (≤2 menit):** fokus pada **2–4 pihak** saja agar tetap padat dan jelas di audio maupun visual.
-- **Konsistensi Fisik & Material:** warna, bahan, ukuran, waktu (siang/malam), dan posisi tubuh/benda harus konsisten sejak awal hingga akhir (contoh: jika di VO disebut memegang *ujung tiang*, di Output 3 juga harus *ujung tiang*, bukan diganti *tengah tiang*; jika benda terbuat dari kayu kering yang rapuh, jelaskan kenapa ia bisa merusak sasaran, seperti membidik celah kunci/titik sambung).
-- **Visual Konkret di Output 3:** ganti istilah abstrak (seperti *"simbol jaringan asing"* atau *"aura luar biasa"*) menjadi bentuk fisik yang langsung bisa digambar animator (mis. *"layar ponsel berubah biru penuh menampilkan ikon garis vertikal berkedip"*).
-- **Zero Ceramah & Zero Info-Dump:** maksimal 2 kalimat pemetaan status di pembuka, dan jangan menutup cerita dengan pesan moral menggurui.
+## Guardrails Kontinuitas Output 1 ↔ Output 2 ↔ Output 3
+- **Batas Aktor (≤2 menit):** fokus pada **2–4 pihak** saja agar jernih di audio maupun visual.
+- **Lacak Properti & Konsistensi Fisik:** jika sebuah benda muncul di lokasi akhir (mis. cangkir di meja utama), pastikan ada adegan karakter membawanya ke sana. Jaga konsistensi warna, bahan, kepemilikan benda, waktu (siang/malam), dan jenis layar/penanda status (fisik vs melayang) di semua output.
+- **Visual Konkret & Tidak Sesak di Output 3:** ganti istilah abstrak (*aura luar biasa, simbol asing*) dengan objek visual yang langsung bisa digambar animator; hindari menumpuk lebih dari 2 informasi visual baru serentak dalam 1 adegan singkat.
+- **Zero Ceramah & Zero Info-Dump:** maksimal 2 kalimat hukum dunia sebelum masuk posisi protagonis; jangan pernah menutup cerita dengan pesan moral menggurui.
