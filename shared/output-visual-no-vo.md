@@ -5,7 +5,13 @@ Tujuan: **prompt bersih** untuk langsung diumpankan ke AI Agent skill pembuat an
 - **NOL teks VO:** dilarang menulis ulang kalimat narasi, dialog dalam tanda kutip (`"..."`), subtitle, atau kata-kata yang diucapkan. Jika ada karakter berbicara/tertawa/berbisik, ubah jadi **aksi fisik & ekspresi** (contoh: *"rival menunjuk kain sambil tertawa mengejek"*).
 - **Netral gaya visual (*Style-Agnostic*):** jangan memaksa gaya render tertentu (jangan menulis *anime*, *Roblox blocky*, *Pixar 3D*, *flat 2D*, dll.) agar skill tujuan bebas menerapkan gayanya sendiri.
 - **Siap pakai dalam 1 *code block*:** cantumkan **Ringkasan Konsep, Latar & Daftar Aktor/Properti Penting**, **Total Durasi**, lalu **Daftar Adegan Bernomor dengan Estimasi Timestamp** (biasanya 6–10 adegan untuk 90 dtk; sesuaikan proporsional jika durasi berbeda). *(Timestamp hanya dipakai di Output 3 untuk memandu ritme animasi, sejajar dengan panjang baca Output 2.)*
-- Tiap adegan cukup memuat detail yang mengarahkan gerak: **Aksi & Ekspresi**, **Komposisi/Kamera Sederhana**, **Suasana/Pencahayaan**, dan **Efek Visual / SFX** bila relevan.
+- **Detail imajinatif & kaya di setiap adegan (sesuai konteks):** imajinasikan dunia adegan sebaik mungkin agar tidak terasa kosong atau generik. Untuk **setiap adegan**, deskripsikan secara hidup dan spesifik:
+  - **Background & Latar:** elemen ruang depan–tengah–belakang, cuaca/waktu, dan detail lingkungan yang relevan dengan cerita.
+  - **Aset & Properti:** benda utama maupun pelengkap, kondisi fisik (usang, retak, basah, berdebu, mengilap), serta tata letaknya.
+  - **Orang Tambahan / Figuran:** karakter latar atau kerumunan yang wajar ada di lokasi beserta posisi, aktivitas, dan reaksi mereka terhadap kejadian (tanpa mengaburkan fokus tokoh utama).
+  - **Suasana & Pencahayaan:** atmosfer emosional, arah/warna cahaya, bayangan, dan kontras ruang.
+  - **Efek Visual & SFX:** partikel lingkungan (asap, debu, percikan, angin, kilatan) serta lapisan bunyi latar dan efek suara.
+  Susun per adegan lewat blok terstruktur seperti **Aksi, Ekspresi & Figuran**, **Background & Aset**, **Kamera**, **Suasana & Pencahayaan**, dan **Efek Visual / SFX**.
 - **Cek kontinuitas fisik terhadap Output 2:** posisi pegangan/benda, arah gerak, waktu (siang/malam), warna/bahan/kepemilikan properti, dan perpindahan barang dari satu meja/lokasi ke lokasi lain harus selaras penuh dengan naskah VO. Hindari menumpuk lebih dari 2 informasi visual baru secara serentak dalam adegan pendek; munculkan berurutan mengikuti irama VO.
 
 ## Contoh Penggalan Format

@@ -89,6 +89,7 @@ git clone https://github.com/RTechnoS/storymotion_ai.git .agents/skills/storymot
 | Gaya / Alias | File | Ringkasan |
 | :--- | :--- | :--- |
 | `balik_kasta` / `balik-kasta` | `styles/balik_kasta.md` | Cerita underdog lintas genre dengan aturan hierarki instan, benih kejanggalan, panggung publik, pembalikan logika, dan twist penutup. |
+| `petualangan_absurd` / `petualangan-absurd` | `styles/petualangan_absurd.md` | Cerita petualangan imajinatif berlatar unik (kapal selam, kota tersembunyi, bunker) dengan tur dunia epik × receh, humor *deadpan*, ekspedisi anomali, dan twist apes/ironis. |
 
 ## Menambah Gaya Baru
 

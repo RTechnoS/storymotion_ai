@@ -16,6 +16,7 @@ Muat **hanya 1 file gaya** yang relevan—jangan membaca semua file di `styles/`
 | Gaya / Alias | File | Kapan Dipilih |
 | :--- | :--- | :--- |
 | `balik_kasta` / `balik-kasta` | `styles/balik_kasta.md` | Cerita underdog lintas genre dengan aturan hierarki instan, kasta bawah & benih kejanggalan, panggung publik, pembalikan logika, lalu twist zoom-out/penutup berkesan. Bukan dongeng moral datar atau slice-of-life biasa. |
+| `petualangan_absurd` / `petualangan-absurd` / `dunia-imajinatif` | `styles/petualangan_absurd.md` | Cerita petualangan imajinatif berlatar unik (kapal selam raksasa, kota tersembunyi, bunker, dll.) dengan gaya *storytime* santai, humor *deadpan* (epik × receh), tur cara hidup dunia, ekspedisi anomali, dan twist apes/ironis/*full-circle*. |
 
 *(Saat menambah gaya baru, cukup tambahkan 1 file di `styles/` dan 1 baris di tabel ini.)*
 
